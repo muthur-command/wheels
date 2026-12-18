@@ -2,5 +2,5 @@ pylint==4.2.0
 pytest==9.2.0
 mypy==2.4.0
 prek==0.6.1
-types-requests==2.33.0.20261006
+types-requests==2.33.0.20261030
 pylint-per-file-ignores==4.0.0
